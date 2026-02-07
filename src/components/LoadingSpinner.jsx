@@ -3,7 +3,7 @@ import { Box, CircularProgress, Typography } from '@mui/material';
 
 const LoadingSpinner = ({ message = 'Loading...' }) => {
   return (
-    <Box
+   <div className='flex justify-center items-center'> <Box
       sx={{
         minHeight: '220px',
         display: 'flex',
@@ -41,7 +41,7 @@ const LoadingSpinner = ({ message = 'Loading...' }) => {
           {message}
         </Typography>
       </Box>
-    </Box>
+    </Box></div>
   );
 };
 
